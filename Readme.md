@@ -47,7 +47,7 @@ MK-AX-Portfolio/
 | 기획 | 기업 경쟁력 분석 | 완료 | [앱 실행](https://greeme99.github.io/CCA/) |
 | 구매 | 비철금속 시세 분석 | 완료 | [앱 실행](https://script.google.com/macros/s/AKfycbzARjJO5Pma7rbJa30HDzsw3ibusLN1goopON5fQ0YOn7oPMukojl9jsFYCv5s230HCDw/exec) |
 | 제조기술 | AOI-Vision Inspection | 시작 전 | [앱 실행](https://greeme99.github.io/AOI-Vision-Inspection/) |
-| 품질 | 실험계획법(DOE) 마스터 | 완료 | [앱 실행](https://greeme99.github.io/DOE/doe/) |
+| 품질 | 실험계획법(DOE) 마스터 | 완료 | [앱 실행](https://greeme99.github.io/easyDOE/) |
 | 영업 | 판매현황 Dashboard | 완료 | [앱 실행](https://greeme99.github.io/mkj/sales_dashboard) |
 | 제조 | 제조설비 & Spareparts 관리 포탈 | 시작 전 | [앱 실행](https://greeme99.github.io/mkj/equipment_spareparts_webapp.html) |
 | 인사 | HR Chatbot | 시작 전 | [앱 실행](https://greeme99-hr-chatbot-srchr-chatbotapp-91wgjl.streamlit.app/) |
