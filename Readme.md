@@ -9,7 +9,7 @@ Notion DB의 최신 카드 이미지와 과제 목록을 기반으로, 부서·�
 
 - **카테고리 필터링**: `전체`, `업무자동화`, `기간 시스템`, `표준화 (DX)`, `기타` 탭 전환
 - **실시간 검색 및 부서 필터**: 과제명, 부서/기능, 설명, 태그 키워드 검색 및 부서/기능 드롭다운 필터
-- **실시간 KPI 요약**: 등록 과제 수(32개), 부서/기능 수, 기간 시스템 수(8개), 실행가능 앱 수(30개) 자동 집계
+- **실시간 KPI 요약**: 등록 과제 수(32개), 부서/기능 수, 기간 시스템 수(8개), 실행가능 앱 수(31개) 자동 집계
 - **카드 기반 실행 UI**: 썸네일 이미지(`assets/thumbs/notion-01.png` ~ `notion-32.png` / Fallback 카드), 진행 상태(`완료` / `시작 전`), 태그, 원클릭 `앱 실행` 버튼 제공
 - **Notion DB 연동**: 상단 `Notion DB` 버튼을 통해 원본 Notion 데이터베이스 바로가기 지원
 - **반응형 그리드**: 데스크톱(4열)부터 태블릿(3열/2열), 모바일(1열)까지 자동 대응
@@ -82,8 +82,8 @@ MK-AX-Portfolio/
 | 사주&운세 | 사주&운세 | 시작 전 | [앱 실행](https://fortunetell-ajmjathc.manus.space) |
 | 코칭 Tool | 인생 수레바퀴 | 완료 | [앱 실행](https://greeme99.github.io/mkj/life-wheel) |
 | 나만의 컬러 (PCA) | Personal Color Analysis | 완료 | [앱 실행](https://personal-color-one.vercel.app/) |
-| 여행 블로그 | 여행 블로그 | 시작 전 | [앱 실행](https://joo.is/ca.travel) |
-| 골프 스윙 트레이너 | 골프 스윙 트레이너 | 시작 전 | 링크 준비 중 |
+| 여행 블로그 | 여행 블로그 | 시작 전 | [앱 실행](https://greeme99.github.io/CA-Travel/landing.html) |
+| 골프 스윙 트레이너 | 골프 스윙 트레이너 | 시작 전 | [앱 실행](https://greeme99.github.io/Golf-Trainer/) |
 | 논문마스터 | 논문 101 (주제 선정 ~ 작성 ~ 발표) 종합 가이드 | 완료 | [앱 실행](https://thesis-guide-app.fly.dev) |
 
 ---
