@@ -1,19 +1,38 @@
-# AX 과제 허브 (MK-AX-Portfolio)
+# MK AX Portfolio (v1.1)
 
-**`ax-gallery4.2.html` (Version 4.2)** 기준으로 정리한 전사 AX(AI Transformation) 과제 실행 허브 및 포트폴리오 갤러리입니다.  
-Notion DB의 최신 카드 이미지와 과제 목록을 기반으로, 부서·카테고리별 AX/DX 과제와 실행 가능한 웹 앱을 한 화면에서 탐색하고 실행할 수 있습니다.
+MK’s AX 컨설팅 3.0의 **AX 과제 Portfolio**를 한 화면에서 보고 바로 실행할 수 있게 만든 갤러리입니다.
+부서·카테고리별 AX 과제 32건을 카드로 보여 주고, 카드의 `앱 실행` 버튼으로 각 웹 앱을 엽니다.
+
+- **운영 주소:** https://greeme99.github.io/MK-AX-Portfolio/
+- **기준 파일:** `MK-AX-Portfolio_v1.1.html` (`index.html`이 이 파일로 이동)
+- **원본 데이터:** Notion `MK’s AX 컨설팅 3.0 / AX 과제 Portfolio` 데이터베이스
 
 ---
 
 ## 주요 기능
 
-- **카테고리 필터링**: `전체`, `업무자동화`, `기간 시스템`, `표준화 (DX)`, `기타` 탭 전환
-- **실시간 검색 및 부서 필터**: 과제명, 부서/기능, 설명, 태그 키워드 검색 및 부서/기능 드롭다운 필터
-- **실시간 KPI 요약**: 등록 과제 수(32개), 부서/기능 수, 기간 시스템 수(8개), 실행가능 앱 수(31개) 자동 집계
-- **카드 기반 실행 UI**: 썸네일 이미지(`assets/thumbs/notion-01.png` ~ `notion-32.png` / Fallback 카드), 진행 상태(`완료` / `시작 전`), 태그, 원클릭 `앱 실행` 버튼 제공
-- **Notion DB 연동**: 상단 `Notion DB` 버튼을 통해 원본 Notion 데이터베이스 바로가기 지원
-- **반응형 그리드**: 데스크톱(4열)부터 태블릿(3열/2열), 모바일(1열)까지 자동 대응
-- **무의존성 단일 파일 구조**: 별도 빌드 과정 없이 순수 HTML/CSS/JavaScript로 동작
+- **카테고리 탭:** `전체`, `업무자동화`, `기간 시스템`, `기타`
+- **검색:** 과제명, 부서, 설명, 태그, 상태 키워드로 실시간 검색
+- **부서 필터:** 10개 부서(개발/총무/환경안전, 구매, 기획, 물류/자재관리, 연구개발, 영업, 인사(HR), 제조, 제조기술, 품질) 드롭다운. 부서를 고르면 업무자동화 과제 기준으로 걸러집니다.
+- **KPI 요약:** 등록 과제 수, 부서 수, 기간 시스템 수, 실행가능 앱 수를 자동 집계
+- **과제 카드:** 썸네일, 부서, 진행 상태(`완료` / `진행 중`), 설명, 태그, `앱 실행` 버튼(새 탭)
+- **반응형 레이아웃:** 데스크톱부터 모바일까지 자동 대응
+- **단일 파일 구조:** 빌드 과정 없이 순수 HTML/CSS/JavaScript로 동작
+
+---
+
+## 배포
+
+`main` 브랜치에 푸시하면 GitHub Pages(`pages build and deployment`)가 자동으로 배포합니다. 별도 빌드나 CI는 없습니다.
+
+## 로컬 실행
+
+```bash
+git clone https://github.com/greeme99/MK-AX-Portfolio.git
+cd MK-AX-Portfolio
+python3 -m http.server 8000
+# 브라우저에서 http://localhost:8000/ 접속
+```
 
 ---
 
@@ -21,97 +40,95 @@ Notion DB의 최신 카드 이미지와 과제 목록을 기반으로, 부서·�
 
 ```text
 MK-AX-Portfolio/
-├── ax-gallery4.2.html     # 메인 기준 갤러리 페이지 (Version 4.2)
-├── index.html             # 기본 인덱스 페이지
+├── index.html                  # MK-AX-Portfolio_v1.1.html로 이동
+├── MK-AX-Portfolio_v1.1.html   # 현재 운영 갤러리 (과제 데이터 포함)
 ├── assets/
-│   └── thumbs/            # 과제 카드 썸네일 이미지 (notion-01.png ~ notion-32.png 등)
-├── push-to-github.sh      # GitHub 푸시 스크립트
-├── push.command           # macOS 실행용 푸시 커맨드
-└── Readme.md              # 프로젝트 문서
+│   └── thumbs/
+│       ├── v1/                 # v1.x 카드 썸네일 (v1-XX.png, 과제명 png)
+│       └── *.png               # 이전 버전 썸네일
+├── MK-AX-Portfolio_v1.0.html   # 이전 버전
+├── ax-gallery*.html            # 이전 버전 갤러리 (v1 ~ v4.2)
+├── push-to-github.sh           # 로컬 푸시 스크립트 (AX-Demo 저장소용 예전 스크립트)
+├── push.command                # macOS 실행용 푸시 커맨드
+└── Readme.md
 ```
 
 ---
 
-## 등록 과제 목록 (총 32개)
+## 등록 과제 목록 (총 32건: 완료 18, 진행 중 14)
 
-### 1. 업무자동화 (15개)
+
+### 1. 업무자동화 (16건)
 
 | 부서/기능 | 과제명 | 상태 | 링크 |
 | :--- | :--- | :---: | :--- |
-| 제조기술 | 동작분석&라인 밸런스 시스템 | 완료 | [앱 실행](https://greeme99.github.io/mkj/vlm-prism) |
-| 제조 | 생산실적 관리 | 시작 전 | [앱 실행](https://script.google.com/macros/s/AKfycbwTMeglYbwUCq1QwoeBsXc3F6MF5Pzxvc8zcu62ARUpIUit4H-jE2gXEaHCDXyGDbc9/exec) |
-| 물류/자재관리 | 재고관리 시스템 | 완료 | [앱 실행](https://greeme99.github.io/mkj/swm.html) |
-| 제조기술 | AOI-PCBA | 시작 전 | [앱 실행](https://greeme99.github.io/AOI-Vision-Inspection/) |
+| 연구개발 | 연구개발 특허 조회 및 침해/소송 리스크 예방 시뮬레이션 시스템 | 진행 중 | [앱 실행](https://ax-patent-manage.vercel.app/) |
 | 연구/개발 | PCB 원판 수율 최적 시뮬레이션 | 완료 | [앱 실행](https://greeme99.github.io/PCB-Yield-Visualizer/) |
-| 품질 | 공정능력지수 산출 | 완료 | [앱 실행](https://greeme99.github.io/mkj/pca) |
-| 기획 | 기업 경쟁력 분석 | 완료 | [앱 실행](https://greeme99.github.io/CCA/) |
+| 제조기술 | AOI-PCBA | 진행 중 | [앱 실행](https://aoi-pcba-intelligence.onrender.com) |
+| 제조기술 | AOI-Vision Inspection | 진행 중 | [앱 실행](https://greeme99.github.io/AOI-Vision-Inspection/) |
+| 제조기술 | 동작분석&라인 밸런스 시스템 | 완료 | [앱 실행](https://greeme99.github.io/mkj/vlm-prism) |
+| 제조 | 제조설비 & Spareparts 관리 포탈 | 진행 중 | [앱 실행](https://greeme99.github.io/mkj/equipment_spareparts_webapp.html) |
+| 품질 | 통계분석 및 품질개선 종합 플랫폼 | 완료 | [앱 실행](https://statpro-mkax.vercel.app/) |
+| 품질 | 실험계획법(DOE) 마스터 | 완료 | [앱 실행](https://easy-doe.vercel.app/) |
+| 개발/총무/환경안전 | 2D/3D CAD Drawing to Cost Simulation | 진행 중 | [앱 실행](https://ax-cad.vercel.app/) |
 | 구매 | 비철금속 시세 분석 | 완료 | [앱 실행](https://script.google.com/macros/s/AKfycbzARjJO5Pma7rbJa30HDzsw3ibusLN1goopON5fQ0YOn7oPMukojl9jsFYCv5s230HCDw/exec) |
-| 제조기술 | AOI-Vision Inspection | 시작 전 | [앱 실행](https://greeme99.github.io/AOI-Vision-Inspection/) |
-| 품질 | 실험계획법(DOE) 마스터 | 완료 | [앱 실행](https://greeme99.github.io/easyDOE/) |
+| 물류/자재관리 | 재고관리 시스템 | 완료 | [앱 실행](https://greeme99.github.io/mkj/swm.html) |
 | 영업 | 판매현황 Dashboard | 완료 | [앱 실행](https://greeme99.github.io/mkj/sales_dashboard) |
-| 제조 | 제조설비 & Spareparts 관리 포탈 | 시작 전 | [앱 실행](https://greeme99.github.io/mkj/equipment_spareparts_webapp.html) |
-| 인사 | HR Chatbot | 시작 전 | [앱 실행](https://greeme99-hr-chatbot-srchr-chatbotapp-91wgjl.streamlit.app/) |
-| 연구/개발 | 기술특허 관리 | 시작 전 | [앱 실행](https://ax-patent-manage.vercel.app/) |
-| 영업 | 수요예측 분석 | 시작 전 | [앱 실행](https://ax-scm.streamlit.app/demand_forecast) |
+| 기획 | 기업 경쟁력 분석 | 완료 | [앱 실행](https://greeme99.github.io/CCA/) |
+| 인사(HRDP) | 인사(HRDP) 직무체계 설계 | 완료 | [앱 실행](https://job-spec-analysis.vercel.app/) |
+| HR 표준화 | HR 업무 표준화 | 완료 | [앱 실행](https://greeme99.github.io/mkj/hr_dx.html) |
+| 제조-설비&부품 표준화 | 제조설비&Spareparts 관리 표준화 | 완료 | [앱 실행](https://greeme99.github.io/mkj/equipment_spareparts.html) |
 
-### 2. 기간 시스템 (8개)
-
-| 부서/기능 | 과제명 | 상태 | 링크 |
-| :--- | :--- | :---: | :--- |
-| R&D(PLM) | R&D Portal | 완료 | [앱 실행](https://greeme99.github.io/AX-PLM/) |
-| MES | 제조 종합 Portal | 완료 | [앱 실행](https://ax-mes.vercel.app) |
-| SCM | SCM Portal | 완료 | [앱 실행](https://ax-scm.streamlit.app/) |
-| WMS | WMS | 시작 전 | 링크 준비 중 |
-| LLM-TCO-Simulator | LLM-TCO-Simulator | 시작 전 | [앱 실행](https://greeme99.github.io/LLM-TCO-Simulator/) |
-| AX-Platform | AX Control Tower Dashboard | 완료 | [앱 실행](https://greeme99.github.io/mkj/ax_platform/#) |
-| ERP | Standard ERP | 완료 | [앱 실행](https://greeme99.github.io/ERP-Portal/) |
-| EIS | Executive Information System | 시작 전 | [앱 실행](https://greeme99.github.io/AX-EIS/eis_prototype_v3.html) |
-
-### 3. 표준화 (DX) (2개)
+### 2. 기간 시스템 (8건)
 
 | 부서/기능 | 과제명 | 상태 | 링크 |
 | :--- | :--- | :---: | :--- |
-| 제조-설비&부품 표준화 | 제조설비&Spareparts 관리 표준화 | 시작 전 | [앱 실행](https://greeme99.github.io/mkj/equipment_spareparts.html) |
-| HR 표준화 | HR 업무 표준화 | 시작 전 | [앱 실행](https://greeme99.github.io/mkj/hr_dx.html) |
+| EIS | Executive Information System | 진행 중 | [앱 실행](https://greeme99.github.io/AX-EIS/eis_prototype_v3.html) |
+| ERP | Standard ERP | 진행 중 | [앱 실행](https://greeme99.github.io/ERP-Portal/) |
+| MES | 제조 종합 Portal | 진행 중 | [앱 실행](https://ax-mes.vercel.app/) |
+| AX-SCM | SCM Portal | 진행 중 | [앱 실행](https://greeme99.github.io/AX-SCM/) |
+| PLM | 연구개발 시스템 (PLM : Product Lifecycle Management) | 진행 중 | [앱 실행](https://greeme99.github.io/AX-PLM/) |
+| QMS | Quality Management System | 진행 중 | [앱 실행](https://greeme99.github.io/AX-QMS/) |
+| FP&MRP | FP(Factory Planning) & MRP | 진행 중 | [앱 실행](https://greeme99.github.io/AX-FPnMRP/) |
+| AX-Platform | AX Control Tower Dashboard | 진행 중 | [앱 실행](https://greeme99.github.io/mkj/ax_platform/#) |
 
-### 4. 기타 (7개)
+### 3. 기타 (8건)
 
 | 부서/기능 | 과제명 | 상태 | 링크 |
 | :--- | :--- | :---: | :--- |
-| 여행 Planner | 여행 Planner | 시작 전 | [앱 실행](https://osakaguide-zbnymgsy.manus.space) |
-| 사주&운세 | 사주&운세 | 시작 전 | [앱 실행](https://fortunetell-ajmjathc.manus.space) |
-| 코칭 Tool | 인생 수레바퀴 | 완료 | [앱 실행](https://greeme99.github.io/mkj/life-wheel) |
+| 여행 블로그 | 캘리포니아 와인, 골프, 드라이브 여행 | 완료 | [앱 실행](https://joo.is/ca.travel) |
 | 나만의 컬러 (PCA) | Personal Color Analysis | 완료 | [앱 실행](https://personal-color-one.vercel.app/) |
-| 여행 블로그 | 여행 블로그 | 시작 전 | [앱 실행](https://greeme99.github.io/CA-Travel/landing.html) |
-| 골프 스윙 트레이너 | 골프 스윙 트레이너 | 시작 전 | [앱 실행](https://greeme99.github.io/Golf-Trainer/) |
-| 논문마스터 | 논문 101 (주제 선정 ~ 작성 ~ 발표) 종합 가이드 | 완료 | [앱 실행](https://thesis-guide-app.fly.dev) |
+| On-Premise LLM-TCO-Simulator | On-Premise LLM-TCO-Simulator | 완료 | [앱 실행](https://greeme99.github.io/On-Premise_LLM-TCO-Simulator/) |
+| Dream-Milestone (코칭 Toolkit) | 대학생-대학원생 대학 진로/진학 멘토링 코칭 프로그램 가이드 | 완료 | [앱 실행](https://sccdm.netlify.app/) |
+| 삼코동 코칭 포털 | 코칭 동호회 코칭 포털(가이드, 참조자료, 코칭툴) | 완료 | [앱 실행](https://scc-coaching.vercel.app/) |
+| 코칭 Tool 나눔터 | Coaching Techknowledge Sharing page | 완료 | [앱 실행](https://mkgreeme-web.github.io/CT-Sharing_Hub/) |
+| 논문마스터 | 논문 101 (주제 선정 ~ 작성 ~ 발표) 종합 가이드 | 완료 | [앱 실행](https://thesis-guide-app.fly.dev/) |
+| 골프 스윙 트레이너 | Golf Swing Trainer | 진행 중 | [앱 실행](https://greeme99.github.io/Golf-Trainer/) |
 
 ---
 
-## 실행 방법
+## 과제 추가·수정 방법
 
-1. 저장소를 클론한 뒤 `ax-gallery4.2.html` 파일을 브라우저로 직접 열거나 로컬 정적 서버로 실행합니다.
-   ```bash
-   python -m http.server 8000
-   ```
-2. 브라우저에서 `http://localhost:8000/ax-gallery4.2.html`에 접속합니다.
-
----
-
-## 과제 추가 및 수정 방법
-
-`ax-gallery4.2.html` 내 `<script>` 블록의 `tasks` 배열에 아래 형식의 객체를 추가하거나 수정합니다.
+1. **Notion 먼저:** `MK’s AX 컨설팅 3.0 / AX 과제 Portfolio`에서 과제명, 부서, 상태, 과제 사례(앱 URL), 썸네일 이미지를 고칩니다.
+2. **썸네일 저장:** 새 썸네일은 `assets/thumbs/v1/`에 1024×656 PNG로 넣습니다.
+3. **갤러리 반영:** `MK-AX-Portfolio_v1.1.html`의 `<script>` 안 `tasks` 배열을 Notion과 같게 고칩니다.
+4. **배포:** `main`에 푸시하면 GitHub Pages가 자동 배포합니다.
 
 ```javascript
 {
-  cat: '업무자동화', // '업무자동화' | '기간 시스템' | '표준화 (DX)' | '기타'
-  dept: '부서/기능명',
+  cat: '업무자동화',          // '업무자동화' | '기간 시스템' | '기타'
+  dept: '품질',               // 카드에 보이는 부서/기능명
+  deptGroup: '품질',          // 부서 필터용 그룹 (업무자동화 과제에 사용)
   title: '과제명',
-  status: '완료', // '완료' | '시작 전'
-  url: 'https://...', // 빈 문자열('')일 경우 '링크 준비 중'으로 비활성화
-  img: 'assets/thumbs/notion-XX.png',
-  icon: 'AX',
+  status: '완료',             // '완료' | '진행 중' | '시작 전'
+  url: 'https://...',         // 빈 문자열('')이면 실행 버튼 비활성
+  img: 'assets/thumbs/v1/v1-XX.png',
+  icon: 'QA',                 // 카드 아이콘 2글자
   tags: ['태그1', '태그2', '태그3'],
-  desc: '과제에 대한 간략한 설명'
+  desc: '과제에 대한 한 줄 설명'
 }
 ```
+
+---
+
+© MK 컨설팅 & 코칭
